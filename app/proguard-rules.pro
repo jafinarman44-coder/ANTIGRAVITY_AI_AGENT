@@ -1,0 +1,1 @@
+# LIFEEASY proguard rules
